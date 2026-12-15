@@ -1,0 +1,14 @@
+body {
+    background-color: aliceblue;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+h1 {
+    color: aqua;
+}
+
+p {color: cadetblue;
+}
